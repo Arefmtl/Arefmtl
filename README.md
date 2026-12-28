@@ -29,6 +29,7 @@
 ### 🔧 About Me
 
 - 🔭 Currently building **AI Agent tools** and **open-source infrastructure**
+- 🌐 Portfolio: **[arefmtl.github.io](https://arefmtl.github.io)** — 10+ ML projects
 - 🌱 Exploring **Cloudflare Workers**, **LLMs**, and **multi-agent systems**
 - 🎯 Looking for **Data Science / ML Engineer** roles
 - 💬 Ask me about **ML, AI, Data Science, Cloudflare, Python**
@@ -117,9 +118,6 @@ Auto-generate beautiful README files for GitHub repos
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=arefmtl&show_icons=true&locale=en&layout=compact&theme=tokyonight&hide_border=true&bg_color=151419&title_color=F56E0F&text_color=FBFBFB" alt="arefmtl top langs" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=arefmtl&theme=tokyonight&hide_border=true&background=151419&ring=F56E0F&fire=F56E0F&currStreakLabel=F56E0F" alt="arefmtl streak stats" />
-</p>
 
 ---
 
